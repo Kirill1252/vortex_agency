@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>VORTEX.STUDIO — Сучасне агентство дизайну та цифрових рішень</title>
+</head>
+<body id="top">
+  <div class="preloader" id="preloader"><div class="spinner"></div></div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">VORTEX<span class="logo-dot">.</span>STUDIO</a>
+
+      <nav class="nav-desktop">
+        <a href="index.html#hero" class="active">Головна</a>
+        <a href="index.html#about">Про нас</a>
+        <a href="index.html#services">Послуги</a>
+        <a href="index.html#portfolio">Портфоліо</a>
+        <div class="nav-dropdown">
+          <a href="#" class="">Сторінки &#9662;</a>
+          <div class="nav-dropdown-menu">
+            <a href="service-details.html">Деталі послуги</a>
+            <a href="portfolio-details.html">Сторінка кейсу</a>
+            <a href="starter-page.html">Базова сторінка</a>
+          </div>
+        </div>
+        <a href="index.html#contact">Контакти</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Обговорити проєкт</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Меню">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Закрити">&times;</button>
+    <a href="index.html#hero">Головна</a>
+    <a href="index.html#about">Про нас</a>
+    <a href="index.html#services">Послуги</a>
+    <a href="index.html#portfolio">Портфоліо</a>
+    <a href="service-details.html">Деталі послуги</a>
+    <a href="portfolio-details.html">Сторінка кейсу</a>
+    <a href="starter-page.html">Базова сторінка</a>
+    <a href="index.html#contact">Контакти</a>
+  </aside>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div data-animate="fade-up" data-delay="80">
+          <span class="hero-subtitle-tag">Digital &amp; Design Studio</span>
+          <h1 class="hero-title">Створюємо <span class="highlight">сильні</span> цифрові продукти</h1>
+          <p class="hero-desc">
+            Проєктуємо сучасні веб-сайти, інтерфейси та комерційні платформи, які підкреслюють статус вашого бренду та стабільно приводять нових клієнтів.
+          </p>
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">Наші послуги &rarr;</a>
+            <a href="#portfolio" class="btn btn-outline">Дивитись портфоліо</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-animate="zoom-in" data-delay="180">
+          <div class="floating-orb orb-1">&#9733;</div>
+          <div class="floating-orb orb-2">&#10022;</div>
+          <div class="hero-image-card">
+            <img src="image/hero-visual.svg" alt="Візуалізація студії">
+            <div class="exp-badge">
+              <span class="num">8+</span>
+              <span class="lbl">років досвіду</span>
+            </div>
+          </div>
+          <div class="client-badge">
+            <strong>240+</strong>
+            <span>реалізованих проєктів</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Про компанію -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Про нас</span>
+          <h2>Про компанію</h2>
+          <p>Поєднуємо естетику сучасного дизайну, чистий код та бізнес-аналітику в єдину систему</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media" data-animate="fade-right">
+            <img src="image/about-studio.svg" alt="Команда студії">
+            <div class="mission-card">
+              <div class="mission-icon">&#9889;</div>
+              <div>
+                <h4>Наша місія</h4>
+                <p>Допомагати компаніям зростати через зрозумілі, швидкі та естетичні цифрові інструменти.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content" data-animate="fade-left" data-delay="120">
+            <span class="tag-pill">Огляд компанії</span>
+            <h3>Системний підхід до розробки та масштабування вашого бренду</h3>
+            <p>
+              Кожен проєкт починається з глибокого занурення у вашу нішу, аналізу конкурентів та побудови логічної структури, яка веде відвідувача до цільової дії.
+            </p>
+            <p>
+              Ми працюємо прозоро на кожному етапі — від інтерактивного прототипу до технічного запуску, оптимізації швидкості та базового SEO.
+            </p>
+            <div class="values-grid">
+              <div class="value-chip"><span class="check">&#10003;</span> Надійність</div>
+              <div class="value-chip"><span class="check">&#10003;</span> Висока якість</div>
+              <div class="value-chip"><span class="check">&#10003;</span> Креативність</div>
+              <div class="value-chip"><span class="check">&#10003;</span> Швидкий зв'язок</div>
+              <div class="value-chip"><span class="check">&#10003;</span> Прозорі терміни</div>
+              <div class="value-chip"><span class="check">&#10003;</span> Підтримка</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card" data-animate="zoom-in" data-delay="50">
+            <div class="stat-icon">&#9786;</div>
+            <div class="stat-value" data-counter="240" data-suffix="+">0</div>
+            <div class="stat-label">Задоволених клієнтів</div>
+          </div>
+          <div class="stat-card" data-animate="zoom-in" data-delay="130">
+            <div class="stat-icon">&#128188;</div>
+            <div class="stat-value" data-counter="380" data-suffix="+">0</div>
+            <div class="stat-label">Успішних проєктів</div>
+          </div>
+          <div class="stat-card" data-animate="zoom-in" data-delay="210">
+            <div class="stat-icon">&#9201;</div>
+            <div class="stat-value" data-counter="1450" data-suffix="+">0</div>
+            <div class="stat-label">Годин підтримки</div>
+          </div>
+          <div class="stat-card" data-animate="zoom-in" data-delay="290">
+            <div class="stat-icon">&#9733;</div>
+            <div class="stat-value" data-counter="98" data-suffix="%">0</div>
+            <div class="stat-label">Повернень клієнтів</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Послуги -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Послуги</span>
+          <h2>Ключові послуги</h2>
+          <p>Комплексні рішення для запуску та розвитку вашої присутності в інтернеті</p>
+        </div>
+
+        <div class="services-cards">
+          <article class="service-card" data-animate="fade-up" data-delay="60">
+            <div>
+              <div class="service-icon">&#10022;</div>
+              <h3>Стратегія та UX-прототип</h3>
+              <p>Досліджуємо аудиторію, формуємо структуру сторінок і проєктуємо зрозумілий шлях клієнта до заявки.</p>
+            </div>
+            <a href="service-details.html" class="card-more">Детальніше &rarr;</a>
+          </article>
+
+          <article class="service-card" data-animate="fade-up" data-delay="140">
+            <div>
+              <div class="service-icon">&#9998;</div>
+              <h3>UI-дизайн та брендинг</h3>
+              <p>Створюємо індивідуальний візуальний стиль, адаптивні макети та сучасні анімаційні мікро-взаємодії.</p>
+            </div>
+            <a href="service-details.html" class="card-more">Детальніше &rarr;</a>
+          </article>
+
+          <article class="service-card" data-animate="fade-up" data-delay="220">
+            <div>
+              <div class="service-icon">&#9881;</div>
+              <h3>Веб-розробка під ключ</h3>
+              <p>Чиста HTML5/CSS3 верстка, інтеграція з Django, CRM-системами, формами заявок та швидкий хостинг.</p>
+            </div>
+            <a href="service-details.html" class="card-more">Детальніше &rarr;</a>
+          </article>
+
+          <article class="service-card" data-animate="fade-up" data-delay="300">
+            <div>
+              <div class="service-icon">&#128200;</div>
+              <h3>SEO та масштабування</h3>
+              <p>Технічна оптимізація швидкості, підключення аналітики Google та налаштування метаданих для пошуку.</p>
+            </div>
+            <a href="service-details.html" class="card-more">Детальніше &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Інтерактивні вкладки (Features Alt) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Переваги</span>
+          <h2>Як ми будуємо проєкти</h2>
+          <p>Оберіть напрямок, щоб переглянути технологічні стандарти нашої роботи</p>
+        </div>
+
+        <div class="tabs-layout" data-tabs>
+          <div class="tab-nav" data-animate="fade-right">
+            <button type="button" class="tab-trigger active" data-target="tab-1">
+              <span class="t-icon">&#9889;</span>
+              <div>
+                <h4>Швидкість та оптимізація</h4>
+                <p>Миттєве завантаження сторінок</p>
+              </div>
+            </button>
+            <button type="button" class="tab-trigger" data-target="tab-2">
+              <span class="t-icon">&#128241;</span>
+              <div>
+                <h4>Адаптивність 100%</h4>
+                <p>Ідеальний вигляд на смартфонах</p>
+              </div>
+            </button>
+            <button type="button" class="tab-trigger" data-target="tab-3">
+              <span class="t-icon">&#128274;</span>
+              <div>
+                <h4>Надійність і безпека</h4>
+                <p>Захист форм та стабільна робота</p>
+              </div>
+            </button>
+          </div>
+
+          <div data-animate="fade-left">
+            <div class="tab-panel active" id="tab-1">
+              <div>
+                <h3>Висока продуктивність</h3>
+                <p>Мінімізуємо зайві скрипти та оптимізуємо графіку, щоб сайт відкривався плавно навіть на мобільному інтернеті.</p>
+                <ul class="check-items">
+                  <li><span class="dot">&#10003;</span> Оптимізація Core Web Vitals</li>
+                  <li><span class="dot">&#10003;</span> Легкі CSS-анімації без лагів</li>
+                  <li><span class="dot">&#10003;</span> Семантична HTML5-розмітка</li>
+                </ul>
+              </div>
+              <img src="image/feature-1.svg" alt="Оптимізація">
+            </div>
+
+            <div class="tab-panel" id="tab-2">
+              <div>
+                <h3>Mobile-First підхід</h3>
+                <p>Понад 70% клієнтів заходять із телефонів. Кожен блок, кнопка та форма продумані під зручне керування пальцем.</p>
+                <ul class="check-items">
+                  <li><span class="dot">&#10003;</span> Зручне висувне мобільне меню</li>
+                  <li><span class="dot">&#10003;</span> Гнучкі сітки Grid та Flexbox</li>
+                  <li><span class="dot">&#10003;</span> Чітка читабельність на всіх екранах</li>
+                </ul>
+              </div>
+              <img src="image/feature-2.svg" alt="Адаптивність">
+            </div>
+
+            <div class="tab-panel" id="tab-3">
+              <div>
+                <h3>Готовність до масштабування</h3>
+                <p>Модульна структура дозволяє легко додавати нові сторінки, підключати адмін-панель, блог чи каталог без переписування сайту.</p>
+                <ul class="check-items">
+                  <li><span class="dot">&#10003;</span> Чиста структура файлів CSS/JS</li>
+                  <li><span class="dot">&#10003;</span> Легка інтеграція з Django / CMS</li>
+                  <li><span class="dot">&#10003;</span> Підтримка після запуску</li>
+                </ul>
+              </div>
+              <img src="image/feature-3.svg" alt="Безпека">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Портфоліо з фільтрацією -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Портфоліо</span>
+          <h2>Обрані проєкти</h2>
+          <p>Приклади сучасних інтерфейсів та концептів — натисніть на стрілку, щоб відкрити сторінку кейсу</p>
+        </div>
+
+        <div class="portfolio-layout">
+          <div class="filter-sidebar" data-animate="fade-right">
+            <button type="button" class="filter-btn active" data-filter="all">Усі проєкти</button>
+            <button type="button" class="filter-btn" data-filter="web">Веб-сайти</button>
+            <button type="button" class="filter-btn" data-filter="branding">Брендинг</button>
+            <button type="button" class="filter-btn" data-filter="platform">Веб-сервіси</button>
+          </div>
+
+          <div class="portfolio-grid" data-animate="fade-up" data-delay="120">
+            <article class="portfolio-item" data-category="web">
+              <img src="image/portfolio-1.svg" alt="Корпоративний портал">
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Веб-сайт</span>
+                <h4>Корпоративна платформа NovaTech</h4>
+                <div class="portfolio-actions">
+                  <button type="button" class="icon-circle-btn" data-lightbox="image/portfolio-1.svg" title="Збільшити">+</button>
+                  <a href="portfolio-details.html" class="icon-circle-btn" title="Відкрити кейс">&rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item" data-category="platform">
+              <img src="image/portfolio-2.svg" alt="Фінтех додаток">
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Веб-сервіс</span>
+                <h4>Інтерактивний FinTech-кабінет</h4>
+                <div class="portfolio-actions">
+                  <button type="button" class="icon-circle-btn" data-lightbox="image/portfolio-2.svg" title="Збільшити">+</button>
+                  <a href="portfolio-details.html" class="icon-circle-btn" title="Відкрити кейс">&rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item" data-category="branding">
+              <img src="image/portfolio-3.svg" alt="Брендинг студії">
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Брендинг</span>
+                <h4>Айдентика та лендинг Aura Studio</h4>
+                <div class="portfolio-actions">
+                  <button type="button" class="icon-circle-btn" data-lightbox="image/portfolio-3.svg" title="Збільшити">+</button>
+                  <a href="portfolio-details.html" class="icon-circle-btn" title="Відкрити кейс">&rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-item" data-category="web">
+              <img src="image/portfolio-4.svg" alt="Каталог рішень">
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Веб-сайт</span>
+                <h4>Цифровий каталог архітектурних рішень</h4>
+                <div class="portfolio-actions">
+                  <button type="button" class="icon-circle-btn" data-lightbox="image/portfolio-4.svg" title="Збільшити">+</button>
+                  <a href="portfolio-details.html" class="icon-circle-btn" title="Відкрити кейс">&rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тарифи -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Тарифи</span>
+          <h2>Пакети послуг</h2>
+          <p>Прозорі умови співпраці для малого бізнесу, студій та корпоративних клієнтів</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card" data-animate="fade-up" data-delay="60">
+            <h3>Старт</h3>
+            <div class="price-num">9 500 <span>грн</span></div>
+            <p class="desc">Оптимальний варіант для швидкого запуску послуг або презентації компанії.</p>
+            <ul class="pricing-list">
+              <li><span>&#10003;</span> Адаптивний Landing Page</li>
+              <li><span>&#10003;</span> Базові анімації та форма заявок</li>
+              <li><span>&#10003;</span> Базове SEO-налаштування</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Обрати пакет</a>
+          </article>
+
+          <article class="pricing-card featured" data-animate="fade-up" data-delay="140">
+            <span class="popular-badge">Рекомендовано</span>
+            <h3>Бізнес</h3>
+            <div class="price-num">24 000 <span>грн</span></div>
+            <p class="desc">Багатосторінковий сайт з індивідуальною структурою та деталізацією послуг.</p>
+            <ul class="pricing-list">
+              <li><span>&#10003;</span> До 6 продуманих сторінок</li>
+              <li><span>&#10003;</span> Інтерактивні фільтри та галерея</li>
+              <li><span>&#10003;</span> Підключення аналітики та CRM</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Обрати пакет</a>
+          </article>
+
+          <article class="pricing-card" data-animate="fade-up" data-delay="220">
+            <h3>Преміум</h3>
+            <div class="price-num">48 000 <span>грн</span></div>
+            <p class="desc">Комплексний веб-сервіс із персональним дизайном, адмін-панеллю та підтримкою.</p>
+            <ul class="pricing-list">
+              <li><span>&#10003;</span> Унікальний UI/UX дизайн</li>
+              <li><span>&#10003;</span> Каталог, блог та Django Admin</li>
+              <li><span>&#10003;</span> Пріоритетна технічна підтримка</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Обрати пакет</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Питання</span>
+          <h2>Часті запитання</h2>
+          <p>Зібрали відповіді на основні організаційні та технічні питання</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-support-box" data-animate="fade-right">
+            <h3>Потрібна консультація?</h3>
+            <p>Напишіть нам — допоможемо визначити оптимальний формат сайту, підібрати домен та оцінити терміни запуску.</p>
+            <a href="#contact" class="btn btn-primary">Зв'язатися з нами</a>
+          </div>
+
+          <div data-animate="fade-left">
+            <div class="faq-pills">
+              <button type="button" class="faq-pill active" data-group="faq-general">Загальні</button>
+              <button type="button" class="faq-pill" data-group="faq-tech">Технічні</button>
+            </div>
+
+            <div class="faq-group active" id="faq-general">
+              <div class="faq-item open">
+                <div class="faq-q">Скільки часу займає розробка сайту? <span class="plus">+</span></div>
+                <div class="faq-a">Односторінковий сайт створюється за 5–10 днів, багатосторінковий корпоративний проєкт — від 2 до 4 тижнів залежно від обсягу контенту.</div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-q">Чи зможу я самостійно змінювати тексти? <span class="plus">+</span></div>
+                <div class="faq-a">Так, код максимально чистий для редагування, а за потреби ми підключаємо зручну адмін-панель для керування контентом і SEO.</div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-q">Як відбувається оплата та співпраця? <span class="plus">+</span></div>
+                <div class="faq-a">Працюємо поетапно: погоджуємо структуру, робимо дизайн і верстку, тестуємо на всіх пристроях та запускаємо сайт на вашому домені.</div>
+              </div>
+            </div>
+
+            <div class="faq-group" id="faq-tech">
+              <div class="faq-item open">
+                <div class="faq-q">Чи допомагаєте ви з доменом та хостингом? <span class="plus">+</span></div>
+                <div class="faq-a">Так, перевіряємо вільні домени в потрібній зоні (.ua, .com.ua, .com), налаштовуємо SSL-сертифікат та переносимо сайт на сервер.</div>
+              </div>
+              <div class="faq-item">
+                <div class="faq-q">Чи підготовлений сайт до просування в Google? <span class="plus">+</span></div>
+                <div class="faq-a">Кожна сторінка має правильну ієрархію заголовків, метатеги, швидке завантаження та адаптивність для мобільного пошуку.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="team-head" data-animate="fade-up">
+          <div>
+            <span class="tag-pill">Команда</span>
+            <h2>Наші спеціалісти</h2>
+          </div>
+          <div class="slider-controls">
+            <button type="button" class="slider-btn" id="teamPrev" aria-label="Назад">&larr;</button>
+            <button type="button" class="slider-btn" id="teamNext" aria-label="Вперед">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="team-track" id="teamTrack" data-animate="fade-up" data-delay="120">
+          <article class="team-card">
+            <img src="image/team-1.svg" alt="Максим Дорошенко">
+            <div class="team-body">
+              <h3>Максим Дорошенко</h3>
+              <span class="role">Tech Lead / Full-Stack</span>
+              <p>Архітектура проєктів, інтеграція з Django, оптимізація швидкості та безпеки.</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/team-2.svg" alt="Софія Коваль">
+            <div class="team-body">
+              <h3>Софія Коваль</h3>
+              <span class="role">UI/UX Designer</span>
+              <p>Проєктування сучасних інтерфейсів, дизайн-систем та візуальної айдентики.</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/team-3.svg" alt="Артем Мельник">
+            <div class="team-body">
+              <h3>Артем Мельник</h3>
+              <span class="role">Frontend Developer</span>
+              <p>Адаптивна верстка, плавні анімації, інтерактивні елементи та висока продуктивність.</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/team-4.svg" alt="Олена Савченко">
+            <div class="team-body">
+              <h3>Олена Савченко</h3>
+              <span class="role">Project Manager</span>
+              <p>Комунікація з клієнтами, планування етапів та контроль якості кожного релізу.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакти -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-title" data-animate="fade-up">
+          <span class="bg-word">Контакти</span>
+          <h2>Зв'яжіться з нами</h2>
+          <p>Розкажіть коротко про ваш проєкт — підготуємо пропозицію та оцінку термінів</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-box" data-animate="fade-right">
+            <h3>Контактна інформація</h3>
+            <p>Працюємо з клієнтами по всій Україні та за кордоном. Відповідаємо оперативно в робочі години.</p>
+            <div class="c-card">
+              <h4>Локація</h4>
+              <p>м. Дніпро / м. Київ, Україна</p>
+            </div>
+            <div class="c-card">
+              <h4>Телефон</h4>
+              <p>+38 (067) 000-00-00</p>
+            </div>
+            <div class="c-card">
+              <h4>Email</h4>
+              <p>hello@vortex.studio</p>
+            </div>
+            <div class="c-card">
+              <h4>Графік роботи</h4>
+              <p>Пн–Сб: 09:00 – 19:00</p>
+            </div>
+          </div>
+
+          <div class="contact-form-box" data-animate="fade-left">
+            <h3>Надіслати повідомлення</h3>
+            <p>Заповніть форму нижче — ми зв'яжемося з вами зручним способом.</p>
+            <form id="contactForm">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="name">Ваше ім'я</label>
+                  <input type="text" id="name" required placeholder="Олександр">
+                </div>
+                <div class="form-field">
+                  <label for="phone">Телефон або Telegram</label>
+                  <input type="text" id="phone" required placeholder="+38 (0__) ___-__-__">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="subject">Тема звернення</label>
+                <input type="text" id="subject" placeholder="Розробка сайту / консультація">
+              </div>
+              <div class="form-field">
+                <label for="message">Повідомлення</label>
+                <textarea id="message" rows="4" required placeholder="Коротко опишіть вашу задачу"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Надіслати заявку &rarr;</button>
+              <div class="form-notice" id="formNotice" hidden>
+                Дякуємо! Ваше повідомлення успішно відправлено. Ми скоро зв'яжемося з вами.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 16px;">VORTEX<span class="logo-dot">.</span>STUDIO</a>
+        <p>Сучасні цифрові рішення, веб-дизайн, брендинг та масштабовані комерційні сервіси для амбітного бізнесу.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навігація</h4>
+        <ul>
+          <li><a href="index.html#hero">Головна</a></li>
+          <li><a href="index.html#about">Про компанію</a></li>
+          <li><a href="index.html#services">Послуги</a></li>
+          <li><a href="index.html#portfolio">Портфоліо</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Внутрішні сторінки</h4>
+        <ul>
+          <li><a href="service-details.html">Деталі послуги</a></li>
+          <li><a href="portfolio-details.html">Деталі проєкту</a></li>
+          <li><a href="starter-page.html">Стартова сторінка</a></li>
+          <li><a href="index.html#faq">Часті запитання</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакти</h4>
+        <p>м. Дніпро / м. Київ, Україна</p>
+        <p><strong>Телефон:</strong> +38 (067) 000-00-00</p>
+        <p><strong>Email:</strong> hello@vortex.studio</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 VORTEX.STUDIO. Усі права захищено.</span>
+      <span>Сучасна багатосторінкова HTML5-верстка</span>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-top" id="scrollTop" aria-label="Нагору">&uarr;</a>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Закрити">&times;</button>
+      <img src="" alt="Перегляд роботи" id="lightboxImg">
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

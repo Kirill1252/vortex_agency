@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Деталі послуги — VORTEX.STUDIO</title>
+</head>
+<body id="top">
+  <div class="preloader" id="preloader"><div class="spinner"></div></div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">VORTEX<span class="logo-dot">.</span>STUDIO</a>
+
+      <nav class="nav-desktop">
+        <a href="index.html#hero" class="">Головна</a>
+        <a href="index.html#about">Про нас</a>
+        <a href="index.html#services">Послуги</a>
+        <a href="index.html#portfolio">Портфоліо</a>
+        <div class="nav-dropdown">
+          <a href="#" class="active">Сторінки &#9662;</a>
+          <div class="nav-dropdown-menu">
+            <a href="service-details.html">Деталі послуги</a>
+            <a href="portfolio-details.html">Сторінка кейсу</a>
+            <a href="starter-page.html">Базова сторінка</a>
+          </div>
+        </div>
+        <a href="index.html#contact">Контакти</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Обговорити проєкт</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Меню">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Закрити">&times;</button>
+    <a href="index.html#hero">Головна</a>
+    <a href="index.html#about">Про нас</a>
+    <a href="index.html#services">Послуги</a>
+    <a href="index.html#portfolio">Портфоліо</a>
+    <a href="service-details.html">Деталі послуги</a>
+    <a href="portfolio-details.html">Сторінка кейсу</a>
+    <a href="starter-page.html">Базова сторінка</a>
+    <a href="index.html#contact">Контакти</a>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container" data-animate="fade-up">
+        <h1>Веб-розробка та цифровий дизайн</h1>
+        <p>Повний цикл створення сучасних комерційних сайтів: від бізнес-аналітики та прототипу до запуску й технічної підтримки.</p>
+        <div class="breadcrumbs">
+          <a href="index.html">Головна</a>
+          <span>/</span>
+          <span>Деталі послуги</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container details-grid">
+        <aside data-animate="fade-right">
+          <div class="sidebar-card">
+            <h3>Огляд напрямку</h3>
+            <div class="meta-row"><span>Термін запуску</span><strong>від 7 днів</strong></div>
+            <div class="meta-row"><span>Оцінка клієнтів</span><strong>4.9 / 5</strong></div>
+            <div class="meta-row"><span>Реалізовано</span><strong>180+ сайтів</strong></div>
+            <div class="meta-row"><span>Гарантія</span><strong>12 місяців</strong></div>
+          </div>
+
+          <div class="sidebar-card" style="background: linear-gradient(145deg, rgba(14,165,233,0.16), var(--surface));">
+            <h3>Потрібна оцінка?</h3>
+            <p style="color: var(--text-muted); margin-bottom: 18px; font-size: 14.5px;">
+              Обговоримо вашу задачу та підберемо оптимальний стек і бюджет.
+            </p>
+            <a href="index.html#contact" class="btn btn-primary" style="width: 100%;">Замовити дзвінок</a>
+          </div>
+        </aside>
+
+        <div data-animate="fade-left">
+          <div class="tabs-layout" style="grid-template-columns: 1fr;" data-tabs>
+            <div class="faq-pills">
+              <button type="button" class="faq-pill tab-trigger active" data-target="srv-1" style="padding: 10px 20px;">Огляд</button>
+              <button type="button" class="faq-pill tab-trigger" data-target="srv-2" style="padding: 10px 20px;">Етапи роботи</button>
+              <button type="button" class="faq-pill tab-trigger" data-target="srv-3" style="padding: 10px 20px;">Результати</button>
+            </div>
+
+            <div class="tab-panel active" id="srv-1" style="grid-template-columns: 1fr;">
+              <div>
+                <img src="image/service-banner.svg" alt="Огляд послуги" style="margin-bottom: 24px;">
+                <h3>Індивідуальний підхід до кожного бізнесу</h3>
+                <p>Ми не використовуємо шаблонні рішення без адаптації. Кожна сторінка проєктується під конкретні цілі вашої компанії: збільшення заявок, презентація послуг чи запуск каталогу.</p>
+                <ul class="check-items">
+                  <li><span class="dot">&#10003;</span> Адаптивна верстка під усі сучасні екрани</li>
+                  <li><span class="dot">&#10003;</span> Плавні анімації та висока швидкість роботи</li>
+                  <li><span class="dot">&#10003;</span> Чиста структура для подальшого SEO-просування</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="srv-2" style="grid-template-columns: 1fr;">
+              <div>
+                <h3>Покроковий процес розробки</h3>
+                <div class="step-list">
+                  <div class="step-row">
+                    <div class="step-num">01</div>
+                    <div>
+                      <h4>Бриф та аналіз</h4>
+                      <p>Вивчаємо специфіку бізнесу, цільову аудиторію та формуємо структуру сайту.</p>
+                    </div>
+                  </div>
+                  <div class="step-row">
+                    <div class="step-num">02</div>
+                    <div>
+                      <h4>Дизайн та інтерактив</h4>
+                      <p>Узгоджуємо палітру, типографіку, візуальні акценти та сценарії анімацій.</p>
+                    </div>
+                  </div>
+                  <div class="step-row">
+                    <div class="step-num">03</div>
+                    <div>
+                      <h4>Розробка та тестування</h4>
+                      <p>Верстаємо сторінки, підключаємо форми, перевіряємо швидкість і адаптивність.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="srv-3" style="grid-template-columns: 1fr;">
+              <div>
+                <h3>Вимірювані бізнес-показники</h3>
+                <p>Після оновлення дизайну та структури наші клієнти отримують приріст конверсії та зниження показника відмов на мобільних пристроях.</p>
+                <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr); margin-top: 20px;">
+                  <div class="stat-card">
+                    <div class="stat-value">+140%</div>
+                    <div class="stat-label">Зростання заявок</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-value">0.8с</div>
+                    <div class="stat-label">Швидкість відкриття</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-value">99/100</div>
+                    <div class="stat-label">Оцінка оптимізації</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="margin-bottom: 16px;">VORTEX<span class="logo-dot">.</span>STUDIO</a>
+        <p>Сучасні цифрові рішення, веб-дизайн, брендинг та масштабовані комерційні сервіси для амбітного бізнесу.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навігація</h4>
+        <ul>
+          <li><a href="index.html#hero">Головна</a></li>
+          <li><a href="index.html#about">Про компанію</a></li>
+          <li><a href="index.html#services">Послуги</a></li>
+          <li><a href="index.html#portfolio">Портфоліо</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Внутрішні сторінки</h4>
+        <ul>
+          <li><a href="service-details.html">Деталі послуги</a></li>
+          <li><a href="portfolio-details.html">Деталі проєкту</a></li>
+          <li><a href="starter-page.html">Стартова сторінка</a></li>
+          <li><a href="index.html#faq">Часті запитання</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакти</h4>
+        <p>м. Дніпро / м. Київ, Україна</p>
+        <p><strong>Телефон:</strong> +38 (067) 000-00-00</p>
+        <p><strong>Email:</strong> hello@vortex.studio</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 VORTEX.STUDIO. Усі права захищено.</span>
+      <span>Сучасна багатосторінкова HTML5-верстка</span>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-top" id="scrollTop" aria-label="Нагору">&uarr;</a>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Закрити">&times;</button>
+      <img src="" alt="Перегляд роботи" id="lightboxImg">
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
